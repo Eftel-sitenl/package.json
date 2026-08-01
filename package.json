@@ -1,0 +1,10 @@
+{
+  "name": "efteling-storing-checker",
+  "version": "1.0.0",
+  "description": "24/7 Efteling storing checker",
+  "main": "checker.js",
+  "scripts": {
+    "start": "node checker.js"
+  },
+  "dependencies": {}
+}
